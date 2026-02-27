@@ -133,11 +133,6 @@ Initiate an audit of the **checkout-to-order completion process**, with focused 
 
 > Restore conversion from **28% back toward January’s 32% level**
 
-**Estimated impact:**
-
-- +90 additional paying users per month
-- +$9–10K potential revenue recovery
-
 ---
 
 ## Tools Used
